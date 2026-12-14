@@ -1,0 +1,212 @@
+{
+  "_note": "Golden set for data/FL-DermaBench_Report.pdf. 'pages' = 1-based PDF pages holding the answer; 'answer_any' = an answer counts as correct if it contains any of these strings (case-insensitive).",
+  "answerable": [
+    {
+      "question": "What value of mu was used for FedProx?",
+      "pages": [
+        25
+      ],
+      "answer_any": [
+        "0.1"
+      ]
+    },
+    {
+      "question": "What Dirichlet alpha was used to create non-IID hospitals?",
+      "pages": [
+        25
+      ],
+      "answer_any": [
+        "0.5"
+      ]
+    },
+    {
+      "question": "How many images are in DermaMNIST in total?",
+      "pages": [
+        23
+      ],
+      "answer_any": [
+        "10,015",
+        "10015"
+      ]
+    },
+    {
+      "question": "How was the first convolution of ResNet-18 changed for 28x28 images?",
+      "pages": [
+        24
+      ],
+      "answer_any": [
+        "3 x 3",
+        "3x3",
+        "3×3"
+      ]
+    },
+    {
+      "question": "How long did one federated training round take on a T4 GPU?",
+      "pages": [
+        30
+      ],
+      "answer_any": [
+        "7 to 8",
+        "7-8",
+        "7–8",
+        "7 and 8"
+      ]
+    },
+    {
+      "question": "In how many paired comparisons did FedProx get a higher AUC than FedAvg?",
+      "pages": [
+        31
+      ],
+      "answer_any": [
+        "17"
+      ]
+    },
+    {
+      "question": "How many melanoma test images did the benchmark model assign to nevus?",
+      "pages": [
+        28
+      ],
+      "answer_any": [
+        "108"
+      ]
+    },
+    {
+      "question": "What fraction of batches does a straggling hospital complete?",
+      "pages": [
+        26
+      ],
+      "answer_any": [
+        "90"
+      ]
+    },
+    {
+      "question": "What is the maximum number of times a rare image can be repeated per epoch when balancing classes?",
+      "pages": [
+        26
+      ],
+      "answer_any": [
+        "10"
+      ]
+    },
+    {
+      "question": "How was a checkpoint saved so an interrupted Colab run does not leave a truncated file?",
+      "pages": [
+        27
+      ],
+      "answer_any": [
+        "renam"
+      ]
+    },
+    {
+      "question": "Which optimizer and learning rate were used for training?",
+      "pages": [
+        24
+      ],
+      "answer_any": [
+        "adam"
+      ]
+    },
+    {
+      "question": "Why might the official DermaMNIST split slightly overestimate performance?",
+      "pages": [
+        36
+      ],
+      "answer_any": [
+        "lesion"
+      ]
+    },
+    {
+      "question": "Which hospital held about 63% of all training images in the non-IID split?",
+      "pages": [
+        25
+      ],
+      "answer_any": [
+        "h3"
+      ]
+    },
+    {
+      "question": "What happened to accuracy when label smoothing and weight decay were added?",
+      "pages": [
+        29
+      ],
+      "answer_any": [
+        "decreas",
+        "lower",
+        "reduc",
+        "fell",
+        "drop"
+      ]
+    },
+    {
+      "question": "How was the final model chosen for evaluation on the test set?",
+      "pages": [
+        26
+      ],
+      "answer_any": [
+        "validation"
+      ]
+    },
+    {
+      "question": "How many epochs of local training were done in each round?",
+      "pages": [
+        36
+      ],
+      "answer_any": [
+        "1 epoch",
+        "one epoch",
+        "1 local",
+        "single"
+      ]
+    },
+    {
+      "question": "What balanced accuracy did the IID federated models reach?",
+      "pages": [
+        33
+      ],
+      "answer_any": [
+        "0.617",
+        "0.62",
+        "0.657",
+        "0.66",
+        "0.65",
+        "0.64"
+      ]
+    },
+    {
+      "question": "What privacy techniques are suggested as further work?",
+      "pages": [
+        37
+      ],
+      "answer_any": [
+        "secure aggregation",
+        "differential privacy"
+      ]
+    },
+    {
+      "question": "Who was the project guide?",
+      "pages": [
+        2,
+        3
+      ],
+      "answer_any": [
+        "gaur"
+      ]
+    },
+    {
+      "question": "Which seeds were used for the repeated runs?",
+      "pages": [
+        27
+      ],
+      "answer_any": [
+        "42"
+      ]
+    }
+  ],
+  "out_of_scope": [
+    "What is the capital of Australia?",
+    "What accuracy did the model get on chest X-rays?",
+    "How much did the project cost in rupees?",
+    "Which hospital in Dehradun supplied the images?",
+    "What learning rate was used for the transformer model?"
+  ]
+}
