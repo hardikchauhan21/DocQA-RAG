@@ -44,7 +44,7 @@ uvicorn app:app --port 8000       # open http://localhost:8000/docs and try /ask
 | `eval/questions.json` | 20 answerable questions (answer page + expected fact), 5 out-of-scope |
 | `tests/test_rag.py` | Chunk overlap, every retrieval mode, the API's success, refusal, validation and LLM-down paths |
 
-## Design choices (be ready to explain each)
+## Design choices
 
 - **180-word chunks, 40 overlap:** small enough to be specific, big enough to keep a full method paragraph; overlap keeps a sentence split across two chunks findable.
 - **all-MiniLM-L6-v2:** small, fast, good general-purpose embeddings; runs on CPU.
